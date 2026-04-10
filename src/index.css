@@ -1,0 +1,2741 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+
+/* nav Start */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul,li,a{
+    list-style: none;
+    text-decoration: none;
+}
+
+#navhed{
+    background-color: #ffff;
+    padding: 10px 20px;
+}
+
+.navall{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu ul{
+    display: flex;
+    gap: 0 30px;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color: black !important;
+    font-size: 18px;
+    font-family: "Inter", sans-serif;
+}
+
+.navbtn button{
+    padding: 10px 30px !important;
+    background-color: #4285FA;
+    color: #ffff;
+    border: inherit;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+.navbtn button:hover{
+    background-color: blue;
+}
+
+.bar{
+    font-size: 24px;
+    display: none;
+}
+
+/* nav end */
+
+/* dban Start */
+
+#dban{
+    padding: 64px 0;
+    background: linear-gradient(to top, #ffff, rgba(66, 133, 250, 0.397))
+}
+
+.dih5{
+    margin-top: 64px;
+    display: flex;
+    height: 40px;
+    width: 316px;
+    align-items: center;
+    gap: 0 10px;
+    border-radius: 20px;
+    background-color: #ffff;
+    -webkit-border-radius: 20px;
+    -moz-border-radius: 20px;
+    -ms-border-radius: 20px;
+    -o-border-radius: 20px;
+}
+
+.dih5 h5{
+    font-size: 12px;
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    margin: 0;
+}
+
+.dih5 i{
+    font-size: 20px;
+    padding-left: 10px;
+    color: rgba(255, 196, 0, 0.959);
+    display: flex;
+    align-items: center;
+}
+
+.dtitle{
+    margin: 20px 0;
+    font-size: 52px;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+}
+
+.dtitle span{
+    color: #4285FA;
+}
+
+.titbotbtn{
+    margin: 20px 0;
+    display: flex;
+    gap: 0 20px;
+}
+
+.titbotbtn button{
+    height: 36px;
+    width: 156px;
+    padding: 0 10px;
+    background-color: #FFE9E9;
+    color: #DF3636;
+    border-color: #DF3636;
+    outline: none;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+.titbotbtn button:hover{
+    color: #F88513;
+    background-color: #FDF5E6;
+}
+
+.titbotbtn button i{
+   margin: 0 10px;
+}
+
+.dbanpara{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+
+.botbtn{
+    display: flex;
+    gap: 20px 30px ;
+}
+
+.botbtn button{
+    height: 56px;
+    width: 100%;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+.botbtn1{
+    background-color: #4285FA;
+    color: #ffff;
+    border: transparent;
+}
+.botbtn1:hover{
+    background-color: #1E1E1F;
+}
+.botbtn1 i{
+    font-size: 20px;
+    margin: 0 10px;
+}
+
+.botbtn2{
+    background-color: #1E1E1F;
+    color: #ffff;
+    border: transparent;
+}
+.botbtn2:hover{
+    background-color: #4285FA;
+}
+.botbtn2 i{
+    font-size: 20px;
+    margin: 0 10px;
+}
+
+
+
+.dbanri{
+    height: 579px;
+    width: 100%;
+    margin-left: 10%;
+    border: 2px solid #f8861388;
+    box-shadow: 0 6px 20px rgba(248, 133, 19, 0.3);
+    border-radius: 10px;
+    padding: 20px 20px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+.dbanri h2{
+    font-size: 28px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+.dbanri h4{
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+.dbanri h3{
+    margin-top: 25px;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+}
+
+.dbanri input{
+    height: 40px;
+    width: 100%;
+    padding-left: 30px;
+    outline: none;
+    color: #4285FA !important;
+    border: 1px solid #4285FA;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+.dinput1{
+    position: relative;
+}
+.dinput1 i{
+    font-size: 20px;
+    position: absolute;
+    top: 30px;
+    left: 5px;
+    color: #4285FA;
+}
+
+.dinput2{
+    position: relative;
+}
+.dinput2 i{
+    font-size: 16px;
+    position: absolute;
+    top: 8px;
+    left: 5px;
+    color: #4285FA;
+}
+
+.dinput3{
+    position: relative;
+}
+.dinput3 i{
+    font-size: 18px;
+    position: absolute;
+    top: 33px;
+    left: 5px;
+    color: #4285FA;
+}
+
+.doption{
+    height: 40px;
+    width: 100%;
+    padding-left: 30px;
+    padding-right: 10px;
+    outline: none;
+    color: #4285FA !important;
+    border: 1px solid #4285FA;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+.optioni{
+    position: relative;
+}
+.optioni i{
+    font-size: 18px;
+    position: absolute;
+    top: 33px;
+    left: 5px;
+    color: #4285FA;
+}
+
+.rightbotbtn{
+    margin: 20px 0;
+    height: 40px;
+    width: 100%;
+    background-color: #4285FA;
+    color: #ffff;
+    border: transparent;
+    outline: none;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+.rightbotbtn:hover{
+    background-color: #1E1E1F;
+}
+
+.rightbotbtn i{
+    font-size: 24px;
+}
+
+.driboth5{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+
+/* dban End */
+
+/* Promotion Start */
+
+#promotionid{
+    position: relative;
+    margin: 250px 100px;
+}
+
+.pround{
+    position: relative;
+}
+.pround img{
+    height: 374px;
+    width: 100%;
+    margin: 0 0px;
+}
+
+.face img{
+    position: absolute;
+    height: 64px;
+    width: 64px;
+    top: -20px;
+    right: 0;
+}
+.goo img{
+    height: 64px;
+    width: 64px;
+    position: absolute;
+    top: 120px;
+    right: 20px;
+}
+.lov img{
+     height: 64px;
+    width: 64px;
+    position: absolute;
+    top: 60px;
+    right: -40px;
+}
+.lik img{
+    height: 64px;
+    width: 64px;
+    position: absolute;
+    top: 270px;
+    left: -30px;
+}
+.seo img{
+    height: 64px;
+    width: 64px;
+    position: absolute;
+    top: 200px;
+    left: 30px;
+}
+.mar img{
+    height: 64px;
+    width: 64px;
+    position: absolute;
+    top: 320px;
+    left: 20px;
+}
+
+.pvid video{
+    height: 514px;
+    width: 1000px;
+    margin-left: 0px;
+}
+
+.conhed{
+    position: absolute;
+    top: -240px;
+    left: 100px;
+}
+
+.proh2h4 h2{
+    margin: 20px 0;
+    font-size: 56px;
+    font-weight: 800;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+.proh2h4 h2 span{
+    color: #4285FA;
+}
+
+.proh2h4 h4{
+    margin: 20px 0;
+    padding: 0 200px;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+.probot{
+    display: flex;
+    justify-content: space-between;
+}
+
+.pboth3p h3{
+    margin-top: 30px;
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+}
+.pboth3p p{
+    padding-right: 30px;
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+}
+
+
+
+/* Promotion End */
+
+/* chosesestion Start */
+
+#chose{
+    margin-top: 120px;
+    margin-bottom: 64px;
+    padding: 64px 20px;
+    background-color: #E9F0F8;
+}
+.choseh2p h2{
+    margin: 20px 0;
+    font-size: 56px;
+    font-weight: 800;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+.choseh2p h2 span{
+    color: #4285FA;
+}
+
+.choseh2p p{
+    margin: 20px 0;
+    padding: 0 150px;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+.chosecard1{
+    margin-top: 30px;
+    padding: 20px 20px;
+    background-color: #ffff;
+    border-radius: 16px;
+    -webkit-border-radius: 16px;
+    -moz-border-radius: 16px;
+    -ms-border-radius: 16px;
+    -o-border-radius: 16px;
+}
+
+.chosecard1 h4{
+    margin: 20px 0;
+    font-size: 16px;
+    line-height: 25px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+
+.chcardbot{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.chcardbot button{
+    padding: 10px 20px;
+    background-color: #4285FA;
+    color: #ffff;
+    outline: none;
+    border: transparent;
+    border-radius: 15px;
+    -webkit-border-radius: 15px;
+    -moz-border-radius: 15px;
+    -ms-border-radius: 15px;
+    -o-border-radius: 15px;
+}
+.chcardbot button:hover{
+    background-color: #1E1E1F;
+}
+
+.chosecard1 img{
+    height: auto;
+    width: 100%;
+}
+
+.cosmoldbtn{
+    margin: 20px 0;
+    display: flex;
+    justify-content: center;
+}
+.cosmoldbtn button{
+    padding: 10px 30px;
+    color: #ffff;
+    background-color: #4285FA;
+    outline: none;
+    border: transparent;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+.cosmoldbtn button:hover{
+    background-color: #1E1E1F;
+}
+
+/* chosesestion end */
+
+/* Course modle Start */
+
+#cosmudle{
+    padding: 64px 0;
+    background: url(assets/cromudle.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+    width: 100%;
+}
+
+.cosh2p h2{
+    margin: 20px 0;
+    font-size: 56px;
+    font-weight: 800;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+.cosh2p h2 span{
+    color: #4285FA;
+}
+
+.cosh2p p{
+    margin: 20px 0;
+    padding: 0 150px;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+.coscard1{
+    margin: 20px 0;
+    display: flex;
+    gap: 0 20px;
+    align-items: center;
+}
+.coscard1img img{
+    height: auto;
+    width: 100%;
+}
+.coscard1h3 h3{
+    font-size: 18px;
+    line-height: 25px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+}
+
+.coscardhed{
+    margin-top: 20px;
+    border: 2px solid #4285fa75;
+    padding: 10px;
+}
+.coscardhed:hover{
+    background-color: #f886139c;
+}
+.coscardhed p{
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    
+}
+
+
+/* Course modle end */
+
+/* Marketing Banner Start */
+
+.marketbanner img{
+    height: auto;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+/* Marketing Banner End */
+
+/* RoadMap Start */
+
+#roadmap{
+    margin: 50px 0;
+    padding: 40px 0;
+    background-color: rgba(223, 240, 255, 0.295);
+}
+
+.roadh2p h2{
+    margin: 20px 0;
+    font-size: 56px;
+    font-weight: 800;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+.roadh2p h2 span{
+    color: #4285FA;
+}
+
+.roadh2p p{
+    margin: 20px 0;
+    padding: 0 150px;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+.road1{
+    margin: 20px 0;
+    padding: 10px 10px;
+    border: 2px solid transparent;
+    box-shadow: 5px 2px 0px 0px rgba(255, 196, 0, 0.959);
+}
+.road1 img{
+    height: auto;
+    width: 100%;
+}
+.road1 h3{
+    margin: 10px 0;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Roboto", sans-serif;
+}
+.road1 p{
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+
+.road2{
+    margin: 20px 0;
+    padding: 10px 10px;
+    border: 2px solid transparent;
+    box-shadow: 5px 2px 0px 0px rgba(255, 196, 0, 0.959);
+}
+.road2 img{
+    height: auto;
+    width: 100%;
+}
+.road2 h3{
+    margin: 10px 0;
+    font-size: 20px;
+    font-weight: 600;
+    font-family: "Roboto", sans-serif;
+}
+.road2 p{
+    font-size: 14px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+
+/* RoadMap end */
+
+/* Storise Start */
+
+#storise{
+    margin: 64px 0;
+    padding: 0 20px;
+}
+
+.storiseh2p h2{
+    margin: 20px 0;
+    font-size: 56px;
+    font-weight: 800;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+.storiseh2p h2 span{
+    color: #4285FA;
+}
+
+.storiseh2p p{
+    margin: 20px 0;
+    padding: 0 150px;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+.stocard1{
+    display: flex;
+    margin: 20px 0;
+    align-items: center;
+    gap: 0 20px;
+}
+.stocard1img img{
+    height: auto;
+    width: 100%;
+}
+
+.stocard1imgp img{
+    height: auto;
+    width: 100%;
+}
+.stocard1imgp p{
+    font-size: 10px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+.stocard1imgp h3{
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+.stocard1imgp h5{
+    font-size: 10px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+
+
+/* Storise End */
+
+/* Startready Start */
+
+#startredy{
+    padding: 64px 0;
+}
+
+.redybg{
+    margin: 0 20px;
+    background: url(./assets/redybg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 20px 0;
+    width: 100%;
+}
+
+.redytitel{
+    margin: 0px 0;
+    font-size: 52px;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+}
+
+.redytitel span{
+    color: #4285FA;
+}
+
+.redybtn{
+    margin: 20px 0;
+    display: flex;
+    gap: 0 20px;
+}
+
+.redybtn button{
+    height: 36px;
+    width: 256px;
+    padding: 0 10px;
+    background-color: #FFE9E9;
+    color: #DF3636;
+    border-color: #DF3636;
+    outline: none;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+.redybtn button:hover{
+    color: #262626;
+    background-color: blue;
+}
+
+.titbotbtn button i{
+   margin: 0 10px;
+}
+
+.dbanpara{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+
+.readyimg img{
+    margin: 10px 0;
+    height: auto;
+    width: 100%;
+}
+
+
+.redyri{
+    height: 599px;
+    width: 100%;
+    margin-left: 0%;
+    border: 2px solid #f8861388;
+    box-shadow: 0 6px 20px rgba(248, 133, 19, 0.3);
+    border-radius: 10px;
+    padding: 20px 20px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+.redyri h2{
+    font-size: 28px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+.redyri h4{
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+.redyri h3{
+    margin-top: 25px;
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+}
+
+.redyri input{
+    height: 40px;
+    width: 100%;
+    padding-left: 30px;
+    outline: none;
+    color: #4285FA !important;
+    border: 1px solid #4285FA;
+    border-radius: 10px;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+}
+
+
+
+/* Staartreadycar end */
+
+/* frequntly Start */
+
+#frequntly{
+    margin-bottom: 64px;
+}
+.frequntlyh2p h2{
+    text-align: center;
+    font-size: 52px;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+}
+
+.frequntlyh2p h2 span{
+   color: #4285FA;
+}
+.frequntlyh2p p{
+   margin: 20px 0;
+    padding: 0 150px;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+.acimg1 img{
+    height: auto;
+    width: 100%;
+}
+
+.acimg2 img{
+    height: auto;
+    width: 100%;
+}
+
+/* frequntly end */
+
+
+/* Footer start */
+
+#footer{
+    margin-top: 64px;
+    padding-top: 64px;
+    background-color: #0B2440;
+   border-top-left-radius: 100px;
+   border-top-right-radius: 100px;
+}
+
+.fotimg1{
+    margin-bottom: 20px;
+    height: auto;
+    width: 100%;
+}
+
+.foth32div h3{
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+    color: #ffff;
+}
+
+.fhed2div{
+    margin: 20px 0;
+    display: flex;
+    gap: 0 20px;
+    align-items: center;
+}
+
+.fheddiv1 h4{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    color: #ffff;
+}
+.fheddiv2 h4{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    color: #ffff;
+}
+
+.fhedri h3{
+    font-size: 18px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+    color: #ffff;
+}
+.fhedri img{
+    height: auto;
+    width: 100%;
+}
+
+.hrtag{
+    margin: 30px 0;
+    height: 2px;
+    width: 100%;
+    color: #4285FA;
+}
+
+.fotseched{
+    margin: 30px 0;
+}
+
+.fotseched h3{
+    font-size: 16px;
+    line-height: 25px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+    color: #6F7B88;
+    text-align: center;
+}
+.fotseched h4{
+    font-size: 12px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+    color: #6F7B88;
+
+}
+
+
+/* Footer End */
+
+
+
+
+
+
+
+
+
+
+
+/* dnav responsive start*/
+
+@media (max-width: 639px) {
+.navall{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu{
+    position: absolute;
+    top: 75px;
+    left: 50%;
+    transform: translateX(-50%);
+    align-items: center;
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+}
+.menu ul{
+    display: block;
+    gap: 0 30px;
+    background-color: red;
+    padding: 10px 10px;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color: black !important;
+    font-size: 24px;
+    font-family: "Inter", sans-serif;
+}
+
+
+.navbtn button{
+   display: none;
+}
+
+.bar{
+    font-size: 34px;
+    display: block;
+}
+
+.menu{
+    display: none;
+}
+
+.menu.active{
+    display: block;
+}
+
+}
+
+
+@media (min-width: 639px) and (max-width: 767px) {
+.navall{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu{
+    position: absolute;
+    top: 75px;
+    left: 50%;
+    transform: translateX(-50%);
+    align-items: center;
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+}
+.menu ul{
+    display: block;
+    gap: 0 30px;
+    background-color: red;
+    padding: 10px 10px;
+}
+
+.menu ul li{
+    margin: 10px 10px;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color: black !important;
+    font-size: 30px;
+    font-family: "Inter", sans-serif;
+}
+
+
+.navbtn button{
+   display: none;
+}
+
+.bar{
+    font-size: 34px;
+    display: block;
+}
+
+.menu{
+    display: none;
+}
+
+.menu.active{
+    display: block;
+}
+
+}
+
+
+@media (min-width: 768px) and (max-width: 1023px) {
+.navall{
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu{
+    position: absolute;
+    top: 75px;
+    left: 50%;
+    transform: translateX(-50%);
+    align-items: center;
+    -webkit-transform: translateX(-50%);
+    -moz-transform: translateX(-50%);
+    -ms-transform: translateX(-50%);
+    -o-transform: translateX(-50%);
+}
+.menu ul{
+    display: block;
+    gap: 0 30px;
+    background-color: red;
+    padding: 10px 10px;
+}
+
+.menu ul li{
+    margin: 10px 10px;
+}
+
+.menu ul li a{
+    text-decoration: none;
+    color: black !important;
+    font-size: 30px;
+    font-family: "Inter", sans-serif;
+}
+
+
+.navbtn button{
+   display: none;
+}
+
+.bar{
+    font-size: 34px;
+    display: block;
+}
+
+.menu{
+    display: none;
+}
+
+.menu.active{
+    display: block;
+}
+
+}
+
+/* dnav responsive  end*/
+
+/* dban responsive Start*/
+
+@media (max-width: 639px) {
+    .dbanri{
+        margin-top: 20px;
+        margin-left: 0%;
+}
+
+.dih5{
+    margin-top: 0px;
+   height: 60px;
+}
+.dih5 h5{
+    font-size: 18px;
+
+}
+.dih5 i{
+    font-size: 24px;
+}
+
+.dtitle{
+    font-size: 32px;
+}
+
+.titbotbtn{
+    margin: 20px 0px;
+    display: block;
+}
+.titbotbtn button{
+    margin: 10px 20px;
+
+}
+
+.botbtn{
+    display: block;
+}
+
+.botbtn button{
+    margin: 10px 0px;
+}
+
+.dbanri{
+    padding: 10px 10px;
+}
+
+}
+
+@media (min-width: 640px) and (max-width:767px) {
+    .dbanri{
+        margin-top: 20px;
+        margin-left: 0%;
+    }
+
+.dih5{
+    margin-top: 0px;
+    height: 60px;
+    width: 100%;
+}
+.dih5 h5{
+    font-size: 20px;
+
+}
+.dih5 i{
+    font-size: 28px;
+}
+
+.dtitle{
+    font-size: 42px;
+}
+
+.titbotbtn{
+    margin: 20px 0px;
+    display: block;
+}
+.titbotbtn button{
+    margin: 10px 10px;
+
+}
+.dbanpara{
+    font-size: 22px;
+}
+
+.botbtn{
+    display: block;
+}
+
+.botbtn button{
+    margin: 10px 0px;
+}
+
+.dbanri{
+    padding: 10px 10px;
+}
+
+}
+
+@media (min-width: 768px) and (max-width:1023px) {
+    .dbanri{
+        margin-top: 20px;
+        margin-left: 0%;
+    }
+
+.dih5{
+    margin-top: 0px;
+    height: 60px;
+    width: 100%;
+}
+.dih5 h5{
+    font-size: 28px;
+
+}
+.dih5 i{
+    font-size: 30px;
+}
+
+.dtitle{
+    font-size: 62px;
+}
+
+.titbotbtn{
+    margin: 20px 0px;
+    display: block;
+}
+.titbotbtn button{
+    height: 56px;
+    width: 200px;
+    margin: 10px 10px;
+    font-size: 26px;
+
+}
+.dbanpara{
+    font-size: 28px;
+}
+
+.botbtn{
+    display: block;
+}
+
+.botbtn button{
+    height: 100px;
+    margin: 10px 0px;
+    font-size: 30px;
+}
+
+.botbtn1 i{
+    font-size: 36px;
+}
+.botbtn2 i{
+    font-size: 36px;
+}
+
+.dbanri{
+    height: 879px;
+    width: 100%;
+}
+.dbanri{
+    padding: 20px 10px;
+}
+
+.dbanri h2{
+    font-size: 48px;
+}
+.dbanri h4{
+    font-size: 28px;
+}
+.dbanri h3{
+    margin-top: 25px;
+    font-size: 32px !important;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+}
+
+.dbanri input{
+    height: 70px;
+    font-size: 28px;
+    padding-left: 50px;
+}
+.dinput1 i{
+    font-size: 40px;
+    position: absolute;
+    top: 43px;
+    left: 5px;
+    color: #4285FA;
+}
+.dinput2 i{
+    font-size: 30px;
+    position: absolute;
+    top: 10px;
+    left: 5px;
+    color: #4285FA;
+}
+.dinput3 i{
+    font-size: 36px;
+    position: absolute;
+    top: 48px;
+    left: 5px;
+    color: #4285FA;
+}
+
+.doption{
+    height: 70px;
+    font-size: 36px;
+    padding-left: 60px;
+}
+
+.optioni i{
+    font-size: 38px;
+    position: absolute;
+    top: 50px;
+    left: 5px;
+    color: #4285FA;
+}
+
+.rightbotbtn{
+    height: 70px;
+    font-size: 34px;
+}
+
+.rightbotbtn i{
+    font-size: 44px;
+}
+
+.driboth5{
+    font-size: 28px;
+}
+
+
+}
+
+@media (min-width: 1024px) and (max-width:1279px) {
+    .dbanri{
+        margin-top: 20px;
+        margin-left: 0%;
+    }
+
+.dih5{
+    margin-top: 0px;
+    height: 60px;
+    width: 100%;
+}
+.dih5 h5{
+    font-size: 28px;
+
+}
+.dih5 i{
+    font-size: 30px;
+}
+
+.dtitle{
+    font-size: 62px;
+}
+
+.titbotbtn{
+    margin: 20px 0px;
+    display: block;
+}
+.titbotbtn button{
+    height: 56px;
+    width: 200px;
+    margin: 10px 10px;
+    font-size: 26px;
+
+}
+.dbanpara{
+    font-size: 28px;
+}
+
+.botbtn{
+    display: block;
+}
+
+.botbtn button{
+    height: 100px;
+    margin: 10px 0px;
+    font-size: 30px;
+}
+
+.botbtn1 i{
+    font-size: 36px;
+}
+.botbtn2 i{
+    font-size: 36px;
+}
+
+.dbanri{
+    height: 879px;
+    width: 100%;
+}
+.dbanri{
+    padding: 20px 10px;
+}
+
+.dbanri h2{
+    font-size: 48px;
+}
+.dbanri h4{
+    font-size: 28px;
+}
+.dbanri h3{
+    margin-top: 25px;
+    font-size: 32px !important;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+}
+
+.dbanri input{
+    height: 70px;
+    font-size: 28px;
+    padding-left: 50px;
+}
+.dinput1 i{
+    font-size: 40px;
+    position: absolute;
+    top: 43px;
+    left: 5px;
+    color: #4285FA;
+}
+.dinput2 i{
+    font-size: 30px;
+    position: absolute;
+    top: 10px;
+    left: 5px;
+    color: #4285FA;
+}
+.dinput3 i{
+    font-size: 36px;
+    position: absolute;
+    top: 48px;
+    left: 5px;
+    color: #4285FA;
+}
+
+.doption{
+    height: 70px;
+    font-size: 36px;
+    padding-left: 60px;
+}
+
+.optioni i{
+    font-size: 38px;
+    position: absolute;
+    top: 50px;
+    left: 5px;
+    color: #4285FA;
+}
+
+.rightbotbtn{
+    height: 70px;
+    font-size: 34px;
+}
+
+.rightbotbtn i{
+    font-size: 44px;
+}
+
+.driboth5{
+    font-size: 28px;
+}
+
+}
+
+/* dban responsive end */
+
+
+/* promotion responsive Start */
+
+@media (max-width: 639px) {
+
+ #promotionid{
+    height: 630px;
+    width: 100%;
+    margin: 0px 0px;
+    margin-top: 300px;
+    margin-bottom: 64px;
+}
+    
+.pround img{
+    height: 10px;
+    width: 10px;
+    opacity: 1;
+    padding: 0px 0px;
+}
+
+.face img{
+    position: absolute;
+    height: 10px;
+    width: 10px;
+    top: 0px;
+    right: 0;
+}
+.goo img{
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+}
+.lov img{
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+}
+.lik img{
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+.seo img{
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+.mar img{
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+
+.pvid video{
+    height: auto;
+    width: 100%;
+    padding: 0 20px;
+    margin-left: 0px;
+}
+
+.proh2h4 h2{
+    margin: 20px 0;
+    font-size: 36px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+.conhed{
+    position: absolute;
+    top: -300px;
+    left: 0px;
+}
+
+.proh2h4 h4{
+    margin: 20px 0;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.probot{
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+}
+
+@media (min-width: 640px) and (max-width: 767px) {
+
+#promotionid{
+    height: 630px;
+    width: 100%;
+    margin: 0px 0px;
+    margin-top: 300px;
+    margin-bottom: 64px;
+}
+    
+.pround img{
+    height: 10px;
+    width: 10px;
+    opacity: 1;
+    padding: 0px 0px;
+}
+
+.face img{
+    position: absolute;
+    height: 10px;
+    width: 10px;
+    top: 0px;
+    right: 0;
+}
+.goo img{
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+}
+.lov img{
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+}
+.lik img{
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+.seo img{
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+.mar img{
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+
+.pvid video{
+    height: auto;
+    width: 100%;
+    padding: 0 20px;
+    margin-left: 0px;
+}
+
+.proh2h4 h2{
+    margin: 20px 0;
+    font-size: 36px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+.conhed{
+    position: absolute;
+    top: -300px;
+    left: 0px;
+}
+
+.proh2h4 h4{
+    margin: 20px 0;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.probot{
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+
+}
+
+
+@media (min-width: 768px) and (max-width: 1023px) {
+
+ #promotionid{
+    height: 630px;
+    width: 100%;
+    margin: 0px 0px;
+    margin-top: 300px;
+    margin-bottom: 64px;
+}
+    
+.pround img{
+    height: 10px;
+    width: 10px;
+    opacity: 1;
+    padding: 0px 0px;
+}
+
+.face img{
+    position: absolute;
+    height: 10px;
+    width: 10px;
+    top: 0px;
+    right: 0;
+}
+.goo img{
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+}
+.lov img{
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    top: 0px;
+    right: 0px;
+}
+.lik img{
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+.seo img{
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+.mar img{
+    height: 10px;
+    width: 10px;
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+
+.pvid video{
+    height: auto;
+    width: 100%;
+    padding: 0 20px;
+    margin-left: 0px;
+}
+
+.proh2h4 h2{
+    margin: 20px 0;
+    font-size: 36px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+.conhed{
+    position: absolute;
+    top: -300px;
+    left: 0px;
+}
+
+.proh2h4 h4{
+    margin: 20px 0;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.probot{
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+
+ #promotionid{
+    padding: 200px 0px;
+    position: relative;
+}
+    
+.pround img{
+   display: none;
+}
+
+.pvid video{
+    height: 100%;
+    width: 100%;
+    margin-left: 0px;
+}
+
+.proh2h4 h2{
+    margin: 20px 0;
+    font-size: 46px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+.conhed{
+    position: absolute;
+    top: 0px;
+    left: 0px;
+}
+
+.proh2h4 h4{
+    margin: 20px 0;
+    padding: 0 20px;
+    font-size: 28px;
+    line-height: 40px;
+    text-align: center;
+}
+
+.probot{
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.pboth3p h3{
+    margin-top: 30px;
+    font-size: 36px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+}
+.pboth3p p{
+    padding-right: 30px;
+    font-size: 24px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+}
+
+}
+
+/* promotion responsive End */
+
+
+/* choise responsive Start */
+
+@media (max-width: 639px) {
+#chose{
+    margin-top: 0px;
+    padding-top: 0px;
+
+}
+.choseh2p h2{
+    margin: 20px 0;
+    font-size: 36px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+
+.choseh2p p{
+    margin: 20px 0;
+    padding: 0 0;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+}
+
+@media (min-width: 640px) and (max-width:767px) {
+#chose{
+    margin-top: 1020px;
+    padding: 44px 0px;
+
+}
+.choseh2p h2{
+    margin: 20px 0;
+    font-size: 46px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+
+.choseh2p p{
+    margin: 20px 0;
+    padding: 0 0;
+    line-height: 30px;
+    font-size: 22px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+}
+
+@media (min-width: 768px) and (max-width:1023px) {
+#chose{
+    margin-top: 620px;
+    padding: 44px 0px;
+
+}
+.choseh2p h2{
+    margin: 20px 0;
+    font-size: 46px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+
+.choseh2p p{
+    margin: 20px 0;
+    padding: 0 0;
+    line-height: 30px;
+    font-size: 22px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+#chose{
+    margin-top: 1020px;
+    padding: 44px 0px;
+
+}
+.choseh2p h2{
+    margin: 20px 0;
+    font-size: 46px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+
+.choseh2p p{
+    margin: 20px 0;
+    padding: 0 0;
+    line-height: 30px;
+    font-size: 22px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+}
+
+/* Choise responsive End */
+
+/* Course modle responsive Start */
+
+@media (max-width: 639px) {
+    
+.cosh2p h2{
+    margin: 20px 0;
+    font-size: 36px;
+    font-weight: 800;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+
+.cosh2p p{
+    margin: 20px 0;
+    padding: 0 0px;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+#chose{
+    margin-top: 0px;
+}
+
+}
+
+@media (min-width: 639px) and (max-width: 767px) {
+    
+.cosh2p h2{
+    margin: 20px 0;
+    font-size: 36px;
+    font-weight: 800;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+
+.cosh2p p{
+    margin: 20px 0;
+    padding: 0 0px;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+#chose{
+    margin-top: 0px;
+}
+
+}
+
+@media (min-width: 768px) and (max-width: 1023px) {
+    
+#chose{
+    margin-top: 0px;
+}
+
+.cosh2p h2{
+    margin: 20px 0;
+    font-size: 46px;
+    font-weight: 800;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+
+.cosh2p p{
+    margin: 20px 0;
+    padding: 0 0px;
+    line-height: 40px;
+    font-size: 30px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+.coscard1h3 h3{
+    font-size: 30px;
+    line-height: 25px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+}
+
+.coscardhed p{
+    font-size: 22px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    
+}
+
+}
+
+/* Course modle responsive end */
+
+/* Roadmap responsive Start */
+
+@media (max-width: 639px) {
+#roadmap{
+    margin-top: 0px;
+    padding-top: 0px;
+
+}
+.roadh2p h2{
+    margin: 20px 0;
+    font-size: 36px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+
+.roadh2p p{
+    margin: 20px 0;
+    padding: 0 0;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+}
+
+@media (min-width: 640px) and (max-width:767px) {
+#roadmap{
+    margin-top: 0px;
+    padding: 44px 0px;
+
+}
+.roadh2p h2{
+    margin: 20px 0;
+    font-size: 46px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+
+.roadh2p p{
+    margin: 20px 0;
+    padding: 0 0;
+    line-height: 30px;
+    font-size: 22px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+}
+
+@media (min-width: 768px) and (max-width:1023px) {
+#roadmap{
+    margin-top: 20px;
+    padding: 44px 0px;
+
+}
+.roadh2p h2{
+    margin: 20px 0;
+    font-size: 56px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+
+.roadh2p p{
+    margin: 20px 0;
+    padding: 0 0;
+    line-height: 40px;
+    font-size: 28px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+.road1 h3{
+    margin: 10px 0;
+    font-size: 32px;
+    font-weight: 600;
+    font-family: "Roboto", sans-serif;
+}
+.road1 p{
+    font-size: 24px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+
+.road2 h3{
+    margin: 10px 0;
+    font-size: 32px;
+    font-weight: 600;
+    font-family: "Roboto", sans-serif;
+}
+.road2 p{
+    font-size: 24px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+#roadmap{
+    margin-top: 20px;
+    padding: 44px 0px;
+
+}
+.roadh2p h2{
+    margin: 20px 0;
+    font-size: 66px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+
+.roadh2p p{
+    margin: 20px 0;
+    padding: 0 0;
+    line-height: 40px;
+    font-size: 32px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+.road1 h3{
+    margin: 10px 0;
+    font-size: 32px;
+    font-weight: 600;
+    font-family: "Roboto", sans-serif;
+}
+.road1 p{
+    font-size: 24px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+
+.road2 h3{
+    margin: 10px 0;
+    font-size: 32px;
+    font-weight: 600;
+    font-family: "Roboto", sans-serif;
+}
+.road2 p{
+    font-size: 24px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+
+}
+
+
+/* Roadmap Responsive End */
+
+
+
+/* storise responsive Start */
+
+@media (max-width: 639px) {
+
+.storiseh2p h2{
+    margin: 20px 0;
+    font-size: 36px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+
+.storiseh2p p{
+    margin: 20px 0;
+    padding: 0 0;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+}
+
+@media (min-width: 640px) and (max-width:767px) {
+
+.storiseh2p h2{
+    margin: 20px 0;
+    font-size: 46px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+
+.storiseh2p p{
+    margin: 20px 0;
+    padding: 0 0;
+    line-height: 30px;
+    font-size: 22px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+}
+
+@media (min-width: 768px) and (max-width:1023px) {
+
+.storiseh2p h2{
+    margin: 20px 0;
+    font-size: 56px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+
+.storiseh2p p{
+    margin: 20px 0;
+    padding: 0 0;
+    line-height: 40px;
+    font-size: 28px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+.stocard1imgp p{
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+.stocard1imgp h3{
+    font-size: 24px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+.stocard1imgp h5{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+
+
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+#roadmap{
+    margin-top: 20px;
+    padding: 44px 0px;
+
+}
+.roadh2p h2{
+    margin: 20px 0;
+    font-size: 66px;
+    font-weight: 600;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+
+}
+
+.roadh2p p{
+    margin: 20px 0;
+    padding: 0 0;
+    line-height: 40px;
+    font-size: 32px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+.stocard1imgp p{
+    font-size: 20px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+.stocard1imgp h3{
+    font-size: 24px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+.stocard1imgp h5{
+    font-size: 16px;
+    font-weight: 400;
+    font-family: "Roboto", sans-serif;
+}
+}
+
+
+/* Storise Responsive End */
+
+
+
+
+/* dban responsive Start*/
+
+@media (max-width: 639px) {
+    .dbanri{
+        margin-top: 20px;
+        margin-left: 0%;
+}
+
+.dih5{
+    margin-top: 0px;
+   height: 60px;
+}
+.dih5 h5{
+    font-size: 18px;
+
+}
+.dih5 i{
+    font-size: 24px;
+}
+
+.dtitle{
+    font-size: 32px;
+}
+
+.titbotbtn{
+    margin: 20px 0px;
+    display: block;
+}
+.titbotbtn button{
+    margin: 10px 20px;
+
+}
+
+.botbtn{
+    display: block;
+}
+
+.botbtn button{
+    margin: 10px 0px;
+}
+
+.dbanri{
+    padding: 10px 10px;
+}
+
+}
+
+@media (min-width: 640px) and (max-width:767px) {
+    .dbanri{
+        margin-top: 20px;
+        margin-left: 0%;
+    }
+
+.dih5{
+    margin-top: 0px;
+    height: 60px;
+    width: 100%;
+}
+.dih5 h5{
+    font-size: 20px;
+
+}
+.dih5 i{
+    font-size: 28px;
+}
+
+.dtitle{
+    font-size: 42px;
+}
+
+.titbotbtn{
+    margin: 20px 0px;
+    display: block;
+}
+.titbotbtn button{
+    margin: 10px 10px;
+
+}
+.dbanpara{
+    font-size: 22px;
+}
+
+.botbtn{
+    display: block;
+}
+
+.botbtn button{
+    margin: 10px 0px;
+}
+
+.dbanri{
+    padding: 10px 10px;
+}
+
+}
+
+@media (min-width: 768px) and (max-width:1023px) {
+    .dbanri{
+        margin-top: 20px;
+        margin-left: 0%;
+    }
+
+
+.redytitle{
+    font-size: 62px;
+}
+
+.redybtn{
+    margin: 20px 0px;
+    display: block;
+}
+.redybtn button{
+    height: 56px;
+    width: 200px;
+    margin: 10px 10px;
+    font-size: 26px;
+
+}
+.dbanpara{
+    font-size: 28px;
+}
+
+.redyri{
+    height: 879px;
+    width: 100%;
+}
+.redyri{
+    padding: 20px 10px;
+}
+
+.redyri h2{
+    font-size: 48px;
+}
+.redyri h4{
+    font-size: 28px;
+}
+.redyri h3{
+    margin-top: 25px;
+    font-size: 32px !important;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+}
+
+.redyri input{
+    height: 70px;
+    font-size: 28px;
+    padding-left: 50px;
+}
+
+}
+
+@media (min-width: 1024px) and (max-width:1279px) {
+.redyri{
+        margin-top: 20px;
+        margin-left: 0%;
+    }
+
+
+.redytitle{
+    font-size: 62px;
+}
+
+.titbotbtn{
+    margin: 20px 0px;
+    display: block;
+}
+.titbotbtn button{
+    height: 56px;
+    width: 200px;
+    margin: 10px 10px;
+    font-size: 26px;
+
+}
+.dbanpara{
+    font-size: 28px;
+}
+
+.redyri{
+    height: 879px;
+    width: 100%;
+}
+.redyri{
+    padding: 20px 10px;
+}
+
+.redyri h2{
+    font-size: 48px;
+}
+.redyri h4{
+    font-size: 28px;
+}
+.redyri h3{
+    margin-top: 25px;
+    font-size: 32px !important;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+}
+
+.redyri input{
+    height: 70px;
+    font-size: 28px;
+    padding-left: 50px;
+}
+
+
+}
+
+/* dban responsive end */
+
+
+/* frequntly responsive Start */
+
+@media (max-width: 639px) {
+    .frequntlyh2p h2{
+    text-align: center;
+    font-size: 32px;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+}
+
+.frequntlyh2p h2 span{
+   color: #4285FA;
+}
+.frequntlyh2p p{
+   margin: 20px 0;
+    padding: 0 20px;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+.acimg1 img{
+   display: none;
+}
+
+.acimg2 img{
+    display: none;
+}
+}
+
+@media (min-width: 639px) and (max-width:767px) {
+.frequntlyh2p h2{
+    text-align: center;
+    font-size: 32px;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+}
+
+.frequntlyh2p h2 span{
+   color: #4285FA;
+}
+.frequntlyh2p p{
+   margin: 20px 0;
+    padding: 0 20px;
+    line-height: 30px;
+    font-size: 18px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+.acimg1 img{
+  height: auto;
+  width: 100%;
+}
+
+.acimg2 img{
+    height: auto;
+    width: 100%;
+}
+}
+
+@media (min-width: 768px) and (max-width:1023px) {
+.frequntlyh2p h2{
+    text-align: center;
+    font-size: 42px;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+}
+
+.frequntlyh2p h2 span{
+   color: #4285FA;
+}
+.frequntlyh2p p{
+   margin: 20px 0;
+    padding: 0 20px;
+    line-height: 30px;
+    font-size: 28px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+.acimg1 img{
+  height: auto;
+  width: 100%;
+}
+
+.acimg2 img{
+    height: auto;
+    width: 100%;
+}
+}
+@media (min-width: 1024px) and (max-width:1279px) {
+.frequntlyh2p h2{
+    text-align: center;
+    font-size: 42px;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+}
+
+.frequntlyh2p h2 span{
+   color: #4285FA;
+}
+.frequntlyh2p p{
+   margin: 20px 0;
+    padding: 10px 20px;
+    line-height: 30px;
+    font-size: 28px;
+    font-weight: 400;
+    font-family: "Inter", sans-serif;
+    text-align: center;
+}
+
+.acimg1 img{
+  height: auto;
+  width: 100%;
+}
+
+.acimg2 img{
+    height: auto;
+    width: 100%;
+}
+}
+
+/* frequntly responsive end */
